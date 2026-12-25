@@ -1,0 +1,60 @@
+{
+  "name": "deadlink-check",
+  "version": "1.0.0-beta.0",
+  "description": "Catch likely broken internal links before deployment.",
+  "type": "module",
+  "bin": {
+    "deadlink-check": "./dist/cli/index.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "prepublishOnly": "npm run typecheck && npm run build && npm test"
+  },
+  "keywords": [
+    "deadlink",
+    "broken-links",
+    "link-checker",
+    "nextjs",
+    "vite",
+    "static-analysis",
+    "ast",
+    "cli",
+    "isuh"
+  ],
+  "author": "isuh & co",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sumeethibare/deadlink-check.git"
+  },
+  "homepage": "https://github.com/sumeethibare/deadlink-check#readme",
+  "bugs": {
+    "url": "https://github.com/sumeethibare/deadlink-check/issues"
+  },
+  "dependencies": {
+    "typescript": "^5.9.3"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsup": "^9.0.0",
+    "vitest": "^5.1.2"
+  }
+}

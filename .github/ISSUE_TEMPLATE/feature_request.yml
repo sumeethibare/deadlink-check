@@ -1,0 +1,39 @@
+name: Feature Request
+description: Propose a new feature, framework adapter, or DX improvement for deadlink-check
+title: "feat: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting an improvement to **deadlink-check** (`isuh & co`).
+        We keep the package small, fast, offline-first, and focused on static internal link checking.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem statement
+      description: What gap, false positive, or workflow limitation are you running into?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe the CLI flag, config option, API change, or route-discovery behavior you would like.
+    validations:
+      required: true
+
+  - type: textarea
+    id: examples
+    attributes:
+      label: Example usage
+      description: Show how you expect to use this in the CLI, `deadlink.config.json`, or code.
+      render: text
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Any workarounds (e.g., `ignorePaths`, `aliases`, `routes`, `rewrites`) you tried.

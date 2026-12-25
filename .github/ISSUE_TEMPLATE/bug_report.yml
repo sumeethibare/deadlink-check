@@ -1,0 +1,85 @@
+name: Bug Report
+description: Report a bug, false positive, false negative, or crash in deadlink-check
+title: "fix: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting an issue in **deadlink-check** (`isuh & co`).
+        For security vulnerabilities, please do not open a public issue — use [Security Advisories](https://github.com/sumeethibare/deadlink-check/security/advisories/new).
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the unexpected behavior (e.g., false positive, missed broken link, crash, wrong exit code).
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What did you expect `deadlink-check` to report or do?
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Minimal reproduction
+      description: Include relevant config (`deadlink.config.json`), directory structure, snippet, or CLI command.
+      placeholder: |
+        Command: npx deadlink-check --framework next --verbose
+        Snippet: <Link href="/example">Example</Link>
+    validations:
+      required: true
+
+  - type: dropdown
+    id: framework
+    attributes:
+      label: Framework mode
+      options:
+        - auto
+        - next (App Router)
+        - next (Pages Router)
+        - vite
+        - static / HTML / Markdown
+        - programmatic API
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: deadlink-check version
+      placeholder: "1.0.0"
+    validations:
+      required: true
+
+  - type: input
+    id: node-version
+    attributes:
+      label: Node.js version
+      placeholder: "22.x / 24.x / 26.x"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options:
+        - Windows
+        - macOS
+        - Linux
+    validations:
+      required: true
+
+  - type: textarea
+    id: output
+    attributes:
+      label: CLI or JSON output
+      description: Paste relevant output (redact private paths or secrets if needed).
+      render: text

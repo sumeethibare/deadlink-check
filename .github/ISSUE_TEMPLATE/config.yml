@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security Vulnerability Report
+    url: https://github.com/sumeethibare/deadlink-check/security/policy
+    about: Please report security vulnerabilities privately instead of opening a public issue.
+  - name: Documentation & README
+    url: https://github.com/sumeethibare/deadlink-check#readme
+    about: Check CLI flags, configuration fields, framework compatibility, and known limitations.
