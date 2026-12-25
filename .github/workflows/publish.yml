@@ -293,7 +293,7 @@ jobs:
             const npmrcPath = path.join(tmpDir, ".npmrc");
             fs.writeFileSync(
               npmrcPath,
-              `${scope}:registry=https://npm.pkg.github.com\n//npm.pkg.github.com/:_authToken=${NODE_AUTH_TOKEN}\n`,
+              scope + ":registry=https://npm.pkg.github.com\n//npm.pkg.github.com/:_authToken=${NODE_AUTH_TOKEN}\n",
               { mode: 0o600 }
             );
             const ghExists = checkVersionExists({
